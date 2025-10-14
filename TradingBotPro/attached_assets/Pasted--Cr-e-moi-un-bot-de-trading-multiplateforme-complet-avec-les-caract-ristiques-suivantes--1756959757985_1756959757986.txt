@@ -1,0 +1,97 @@
+
+Crée-moi un bot de trading multiplateforme complet avec les caractéristiques suivantes :
+
+### 🔑 Fonctionnalités principales :
+
+1. Connexion multi-utilisateurs et multi-exchange :
+
+   * Chaque utilisateur connecte son compte via ses propres clés API (MetaTrader 5, RaiseFX, OANDA, Binance, Kraken, etc.).
+   * Les clés API doivent être stockées chiffrées et utilisées uniquement pour placer des ordres.
+
+2. Automatisation du trading :
+
+   * Possibilité de lancer des trades automatiquement (sur comptes réels ou démo/paper trading).
+   * Paramètres ajustables : stop loss, take profit, trailing stop, levier, taille de position.
+   * Exécution intelligente : market, limit, stop-limit, trailing stop.
+   * Gestion du slippage et du routing d’ordres (meilleur carnet ou exchange).
+
+3. Stratégies de trading intégrées (l’utilisateur choisit dans une interface) :
+
+   * Par défaut : scalping.
+   * Autres disponibles : swing trading, arbitrage, grid trading, trend following.
+   * Indicateurs techniques : RSI, MACD, Bollinger, EMA, Ichimoku, etc.
+   * Analyse quantitative : volatilité, corrélations, modèles statistiques.
+   * Machine Learning / IA : détection de patterns, prédictions de prix.
+
+4. Gestion du risque et du capital :
+
+   * Stop-loss et take-profit automatiques.
+   * Trailing stop dynamique.
+   * Position sizing automatique en fonction du capital.
+   * Gestion du levier et marges.
+   * Diversification (l’utilisateur peut restreindre aux actifs qu’il veut).
+   * Tolérance aux pannes (reconnexion API, redémarrage automatique).
+
+5. Interface utilisateur (dashboard) :
+
+   * Multilingue (FR/EN/DE).
+   * Sélection d’un actif ou crypto → affiche son graphique (TradingView charts).
+   * Infos et événements économiques (Investing.com).
+   * Tableau de bord en temps réel : positions ouvertes, PnL, performances.
+   * Logs détaillés + rapports/statistiques (rendement, drawdown, Sharpe ratio).
+   * Alertes (email, SMS, Telegram, Discord, WhatsApp).
+
+6. Surveillance et sécurité :
+
+   * Monitoring 24/7 (sur serveur, VPS ou cloud).
+   * Détection d’anomalies (ordres non exécutés, API bloquée).
+   * Gestion sécurisée des clés API (droits limités).
+   * Sauvegardes régulières, mises à jour automatiques.
+
+---
+
+### 🔧 Outils / Sources de données :
+
+* TradingView (graphiques, indicateurs).
+* MetaTrader 5 API (trading Forex/CFD).
+* RaiseFX API (via MT5).
+* MetaApi (MT4/MT5 cloud).
+* API REST / WebSocket de brokers (Binance, Kraken, OANDA, Alpaca, etc.).
+* Investing.com (calendrier économique, actualités).
+* ChatGPT / IA ML pour détection de patterns et prédictions.
+
+---
+
+### ⚙️ Exigences techniques :
+
+* Efficace, robuste, sécurisé.
+* Architecture modulaire : une classe par broker (MetaTraderAPI, RaiseFXAPI, OandaAPI, etc.).
+* Backend en Python (gestion des stratégies, IA, exécution des ordres).
+* Interface utilisateur avec React + Tailwind (tableau de bord moderne, responsive).
+* Communication entre backend et frontend via FastAPI (ou Flask).
+* Stockage des utilisateurs + clés API dans base chiffrée (PostgreSQL ou MongoDB).
+* Support du paper trading.
+* Logs, monitoring, redémarrage automatique en cas de crash.
+
+---
+
+### 🎯 Objectif :
+
+Un bot de trading multiplateforme clé en main :
+
+* qui permet aux utilisateurs de connecter leurs comptes de trading (réels ou démo),
+* qui peut exécuter des stratégies automatiquement,
+* qui fournit en plus des opportunités de trades clés basées sur IA/indicateurs,
+* qui affiche une interface claire avec graphiques, actualités et performances,
+* et qui minimise au maximum les pertes avec une gestion du risque stricte.
+
+---
+
+👉 IMPORTANT  :
+* Génère le projet avec une architecture claire (/backend, /frontend, /db).
+* Prévois un fichier .env pour stocker les identifiants API utilisateurs.
+Mets en place un système de tâches asynchrones (par ex. Celery ou asyncio) pour gérer les trades multi-utilisateurs.
+Fournis un guide d’installation et d’utilisation basique.
+L'automatisation des trades n sont pas obligatoire, l'utilisateur peux choisir d'avoir les informations chez le bot et de lancer les trades lui meme.
+
+---
